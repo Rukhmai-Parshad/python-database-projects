@@ -12,9 +12,9 @@ from src.config.config import (
 
 from src.database.database_manager import DatabaseManager
 from src.services.import_service import ImportService
-from src.validators.validation_service import ValidationService
+from src.services.validation_service import ValidationService
 from src.core.reconciliation_engine import ReconciliationEngine
-from src.reports.report_service import ReportService
+from src.services.report_service import ReportService
 from src.utils.audit_logger import AuditLogger
 
 
