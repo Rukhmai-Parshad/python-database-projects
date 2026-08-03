@@ -65,6 +65,7 @@ Unlike a simple CSV comparison tool, ReconIQ provides a structured reconciliatio
 | Data Processing | Pandas |
 | Excel Support | OpenPyXL |
 | File Formats | CSV, Excel, JSON |
+| Logging | Python Logging |
 | Architecture | Modular Python |
 | Version Control | Git & GitHub |
 
@@ -101,15 +102,12 @@ Unlike a simple CSV comparison tool, ReconIQ provides a structured reconciliatio
 
 # Project Structure
 
-```
+```text
 reconiq/
 │
 ├── data/
 │   ├── input/
-│   ├── output/
-│   └── samples/
-│
-├── docs/
+│   └── output/
 │
 ├── logs/
 │
@@ -121,17 +119,15 @@ reconiq/
 │   ├── config/
 │   ├── core/
 │   ├── database/
-│   ├── models/
-│   ├── reports/
 │   ├── services/
-│   ├── utils/
-│   └── validators/
+│   └── utils/
 │
 ├── tests/
 │
+├── .gitignore
+├── LICENSE
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 └── main.py
 ```
 
@@ -229,7 +225,10 @@ DB_PORT = 3306
 DB_USER = "root"
 DB_PASSWORD = "your_password"
 DB_NAME = "reconiq_db"
+
 ```
+
+Replace your_password with your local MySQL password before running the application.
 
 ---
 
@@ -276,6 +275,8 @@ The project currently supports:
 - CSV
 - Excel (.xlsx)
 
+employees.pdf is included only to demonstrate unsupported file format handling during testing.
+
 ---
 
 # Running the Project
@@ -283,7 +284,7 @@ The project currently supports:
 Run the application from the project root.
 
 ```bash
-python -m main
+python main.py
 ```
 
 If your environment supports it, you can also run:
@@ -502,7 +503,7 @@ Current version supports:
 
 - CSV files
 - Excel files
-- Manual execution
+- Console-based execution
 - Single reconciliation job execution
 
 ---
@@ -565,9 +566,7 @@ See the `LICENSE` file for more information.
 
 **Rukhmai Parshad**
 
-GitHub:
-
-https://github.com/Rukhmai-Parshad
+GitHub: https://github.com/Rukhmai-Parshad
 
 ---
 
